@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   CircleMarker,
   MapContainer,
@@ -8,6 +8,7 @@ import {
   TileLayer,
   useMap,
 } from 'react-leaflet';
+import type { CircleMarker as LeafletCircleMarker } from 'leaflet';
 import type { FeatureCollection, Point } from 'geojson';
 
 type SurveyProperties = {
@@ -25,6 +26,11 @@ type SurveyProperties = {
 };
 type SurveyData = FeatureCollection<Point, SurveyProperties>;
 
+type DisplayFeature = SurveyData['features'][number] & {
+  displayCoords: [number, number]; // [lat, lng]
+  isJittered: boolean;
+};
+
 const SURVEYOR_CONFIG: Record<string, { label: string; color: string }> = {
   '230605110190': { label: 'M Aditya Dzakiyyul F (190)', color: '#16a34a' }, // Hijau
   '230605110074': { label: 'Muhammad Athourrahman (074)', color: '#f97316' }, // Oranye
@@ -41,16 +47,33 @@ function getSurveyorColor(nim: string, kodeTitik: string): string {
   return '#64748b';
 }
 
-function FitBounds({ features }: { features: SurveyData['features'] }) {
+function FitBounds({ features }: { features: DisplayFeature[] }) {
   const map = useMap();
   useEffect(() => {
     if (features.length === 0) return;
-    const bounds = features.map(
-      ({ geometry }) =>
-        [geometry.coordinates[1], geometry.coordinates[0]] as [number, number]
-    );
-    map.fitBounds(bounds, { padding: [30, 30] });
+    const bounds = features.map((f) => f.displayCoords);
+    map.fitBounds(bounds, { padding: [40, 40], maxZoom: 17 });
   }, [features, map]);
+  return null;
+}
+
+function FlyToSelected({
+  target,
+  markerRefs,
+}: {
+  target: DisplayFeature | null;
+  markerRefs: React.MutableRefObject<Record<number, LeafletCircleMarker | null>>;
+}) {
+  const map = useMap();
+  useEffect(() => {
+    if (!target) return;
+    map.flyTo(target.displayCoords, 18, { duration: 0.8 });
+    const timer = setTimeout(() => {
+      const marker = markerRefs.current[target.properties.id];
+      if (marker) marker.openPopup();
+    }, 850);
+    return () => clearTimeout(timer);
+  }, [target, map, markerRefs]);
   return null;
 }
 
@@ -59,6 +82,8 @@ export default function MapView() {
   const [error, setError] = useState<string | null>(null);
   const [selectedNim, setSelectedNim] = useState<string>('ALL');
   const [colorMode, setColorMode] = useState<'surveyor' | 'kesesuaian'>('surveyor');
+  const [activeFeature, setActiveFeature] = useState<DisplayFeature | null>(null);
+  const markerRefs = useRef<Record<number, LeafletCircleMarker | null>>({});
 
   useEffect(() => {
     fetch('/api/survei/titik')
@@ -70,14 +95,49 @@ export default function MapView() {
       .catch((reason: Error) => setError(reason.message));
   }, []);
 
-  const filteredFeatures = useMemo(() => {
+  // Filter berdasarkan surveyor & pisahkan titik yang bertumpuk (spiderfy)
+  const displayFeatures = useMemo<DisplayFeature[]>(() => {
     if (!data) return [];
-    if (selectedNim === 'ALL') return data.features;
-    return data.features.filter(
-      (f) =>
-        f.properties.nim === selectedNim ||
-        f.properties.kode_titik?.startsWith(`TPS-${selectedNim.slice(-3)}`)
-    );
+
+    const filtered =
+      selectedNim === 'ALL'
+        ? data.features
+        : data.features.filter(
+            (f) =>
+              f.properties.nim === selectedNim ||
+              f.properties.kode_titik?.startsWith(`TPS-${selectedNim.slice(-3)}`)
+          );
+
+    // Kelompokkan koordinat yang sama/sangat berdekatan (~5 meter)
+    const coordGroups = new Map<string, number>();
+    return filtered.map((feature) => {
+      const [lng, lat] = feature.geometry.coordinates;
+      const bucketKey = `${lat.toFixed(4)}_${lng.toFixed(4)}`;
+      const indexInGroup = coordGroups.get(bucketKey) || 0;
+      coordGroups.set(bucketKey, indexInGroup + 1);
+
+      if (indexInGroup === 0) {
+        return {
+          ...feature,
+          displayCoords: [lat, lng],
+          isJittered: false,
+        };
+      }
+
+      // Sebar melingkar agar semua marker yang bertumpuk terlihat dan bisa diklik
+      const ring = Math.floor((indexInGroup - 1) / 8) + 1;
+      const angle = ((indexInGroup - 1) % 8) * (Math.PI / 4) + ring * 0.35;
+      const radiusDeg = 0.00012 * ring; // ~13 meter per cincin
+
+      return {
+        ...feature,
+        displayCoords: [
+          lat + radiusDeg * Math.sin(angle),
+          lng + radiusDeg * Math.cos(angle),
+        ],
+        isJittered: true,
+      };
+    });
   }, [data, selectedNim]);
 
   if (error) return <p className="mt-6 rounded bg-red-50 p-4 text-red-700">{error}</p>;
@@ -96,13 +156,16 @@ export default function MapView() {
       {/* Header jumlah titik, filter surveyor, dan pilihan mode warna */}
       <div className="flex flex-col gap-3 border-b p-4 md:flex-row md:items-center md:justify-between">
         <div className="font-medium">
-          Menampilkan {filteredFeatures.length} dari {data.features.length} titik survei
+          Menampilkan {displayFeatures.length} dari {data.features.length} titik survei
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
           <select
             value={selectedNim}
-            onChange={(e) => setSelectedNim(e.target.value)}
+            onChange={(e) => {
+              setSelectedNim(e.target.value);
+              setActiveFeature(null);
+            }}
             className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-700 focus:border-green-600 focus:outline-none"
           >
             <option value="ALL">Semua Surveyor ({data.features.length} titik)</option>
@@ -139,7 +202,10 @@ export default function MapView() {
             <button
               key={nim}
               type="button"
-              onClick={() => setSelectedNim((prev) => (prev === nim ? 'ALL' : nim))}
+              onClick={() => {
+                setSelectedNim((prev) => (prev === nim ? 'ALL' : nim));
+                setActiveFeature(null);
+              }}
               className={`flex items-center gap-1.5 rounded-full border px-2.5 py-1 transition ${
                 selectedNim === nim
                   ? 'border-slate-800 bg-white font-semibold shadow-sm'
@@ -156,14 +222,16 @@ export default function MapView() {
         </div>
       )}
 
-      <MapContainer center={[-7.95, 112.6]} zoom={14} className="h-[70vh] w-full">
+      {/* Peta Leaflet */}
+      <MapContainer center={[-7.95, 112.6]} zoom={14} className="h-[65vh] w-full">
         <TileLayer
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
-        <FitBounds features={filteredFeatures} />
-        {filteredFeatures.map((feature) => {
-          const [lng, lat] = feature.geometry.coordinates;
+        <FitBounds features={displayFeatures} />
+        <FlyToSelected target={activeFeature} markerRefs={markerRefs} />
+        {displayFeatures.map((feature) => {
+          const [origLng, origLat] = feature.geometry.coordinates;
           const {
             id,
             kode_titik,
@@ -185,13 +253,16 @@ export default function MapView() {
           return (
             <CircleMarker
               key={id}
-              center={[lat, lng]}
+              ref={(el) => {
+                markerRefs.current[id] = el;
+              }}
+              center={feature.displayCoords}
               radius={8}
               pathOptions={{
                 color: '#ffffff',
                 weight: 1.5,
                 fillColor: color,
-                fillOpacity: 0.88,
+                fillOpacity: 0.9,
               }}
             >
               <Popup maxWidth={300}>
@@ -214,7 +285,7 @@ export default function MapView() {
                     </div>
                     <div>Tanggal: {new Date(tanggal).toLocaleDateString('id-ID')}</div>
                     <div>
-                      Koordinat: {lat.toFixed(6)}, {lng.toFixed(6)}
+                      Koordinat Asli: {origLat.toFixed(6)}, {origLng.toFixed(6)}
                     </div>
                   </div>
 
@@ -253,6 +324,71 @@ export default function MapView() {
           );
         })}
       </MapContainer>
+
+      {/* Daftar titik interaktif di bawah peta */}
+      <div className="border-t bg-slate-50 p-4">
+        <div className="mb-3 flex items-center justify-between">
+          <h2 className="text-sm font-semibold text-slate-800">
+            Daftar Titik Survei ({displayFeatures.length} titik) — Klik baris untuk menuju lokasi di peta
+          </h2>
+        </div>
+
+        <div className="max-h-72 overflow-y-auto rounded-lg border bg-white">
+          <table className="w-full text-left text-xs text-slate-700">
+            <thead className="sticky top-0 border-b bg-slate-100 text-slate-600">
+              <tr>
+                <th className="px-3 py-2">Kode Titik</th>
+                <th className="px-3 py-2">Surveyor</th>
+                <th className="px-3 py-2">Koordinat (Lat, Lng)</th>
+                <th className="px-3 py-2">Kesesuaian</th>
+                <th className="px-3 py-2 text-right">Skor WP</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y">
+              {displayFeatures.map((feature) => {
+                const [origLng, origLat] = feature.geometry.coordinates;
+                const { id, kode_titik, surveyor, nim, label_kesesuaian, skor_wp } =
+                  feature.properties;
+                const dotColor = getSurveyorColor(nim, kode_titik);
+                const isSelected = activeFeature?.properties.id === id;
+
+                return (
+                  <tr
+                    key={id}
+                    onClick={() => {
+                      setActiveFeature(feature);
+                      window.scrollTo({ top: 120, behavior: 'smooth' });
+                    }}
+                    className={`cursor-pointer transition hover:bg-green-50 ${
+                      isSelected ? 'bg-green-100 font-medium' : ''
+                    }`}
+                  >
+                    <td className="px-3 py-2 font-medium">
+                      <span className="inline-flex items-center gap-1.5">
+                        <span
+                          className="inline-block h-2.5 w-2.5 rounded-full"
+                          style={{ backgroundColor: dotColor }}
+                        />
+                        {kode_titik}
+                      </span>
+                    </td>
+                    <td className="px-3 py-2">{surveyor}</td>
+                    <td className="px-3 py-2 font-mono">
+                      {origLat.toFixed(6)}, {origLng.toFixed(6)}
+                    </td>
+                    <td className="px-3 py-2 capitalize">
+                      {label_kesesuaian ? label_kesesuaian.replace(/_/g, ' ') : '-'}
+                    </td>
+                    <td className="px-3 py-2 text-right font-mono">
+                      {skor_wp ? skor_wp.toFixed(4) : '-'}
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </div>
     </section>
   );
 }
