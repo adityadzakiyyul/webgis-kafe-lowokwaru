@@ -65,9 +65,12 @@ async function importData() {
         continue;
       }
 
-      // Generate kode titik
-      const kodeTitik = `TPS-${String(id).padStart(3, '0')}`;
+      // Generate kode titik unik per surveyor
+      const kodeTitik = `TPS-${nim.slice(-3)}-${String(id).padStart(3, '0')}`;
       const tanggalSurvei = new Date(timestamp).toISOString().split('T')[0];
+
+      // Deteksi koordinat titik_190 yang mengalami double-reprojection (sekitar 99.24° BT)
+      const isDoubleProjected = layer === 'titik_190' && lng < 105;
 
       try {
         // Check if already exists
@@ -78,19 +81,33 @@ async function importData() {
           continue;
         }
 
-        // Insert titik_survei (PostGIS auto-convert 4326 to 32749)
+        // Insert titik_survei & pulihkan koordinat asli bila double-projected
         const [titik] = await sql`
           INSERT INTO titik_survei (
             kode_titik, surveyor_id, kelurahan_id, 
             geom, latitude, longitude, 
             tanggal_survei, waktu_survei, status, created_at, updated_at
-          ) VALUES (
+          )
+          SELECT
             ${kodeTitik}, ${surveyorId}, ${kelurahanId},
-            ST_Transform(ST_SetSRID(ST_MakePoint(${lng}, ${lat}), 4326), 32749),
-            ${lat}, ${lng},
-            ${tanggalSurvei}, ${new Date(timestamp).toISOString().split('T')[1].split('.')[0]},
+            ST_Transform(ST_SetSRID(ST_MakePoint(orig.lon, orig.lat), 4326), 32749),
+            orig.lat,
+            orig.lon,
+            ${tanggalSurvei},
+            ${new Date(timestamp).toISOString().split('T')[1].split('.')[0]},
             'validated', NOW(), NOW()
-          ) RETURNING id
+          FROM (
+            SELECT
+              CASE WHEN ${isDoubleProjected}
+                THEN ST_X(ST_Transform(ST_SetSRID(ST_MakePoint(${lng}, ${lat}), 4326), 32749))
+                ELSE ${lng}
+              END AS lon,
+              CASE WHEN ${isDoubleProjected}
+                THEN ST_Y(ST_Transform(ST_SetSRID(ST_MakePoint(${lng}, ${lat}), 4326), 32749))
+                ELSE ${lat}
+              END AS lat
+          ) AS orig
+          RETURNING id
         `;
 
         // Insert foto if exists
