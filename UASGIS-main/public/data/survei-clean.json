@@ -1,0 +1,1765 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T04:13:55.901Z",
+        "foto": "/uploads/survei/JPEG_20261216041524432.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6036548,
+          -7.942946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T04:16:40.097Z",
+        "foto": "/uploads/survei/JPEG_20261216041657812.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60364333333334,
+          -7.942928333333334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T04:28:40.341Z",
+        "foto": "/uploads/survei/JPEG_20261216042857414.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60800569999998,
+          -7.9564995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T04:30:27.068Z",
+        "foto": "/uploads/survei/JPEG_20261216043041907.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60880166666664,
+          -7.955343333333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T04:32:45.141Z",
+        "foto": "/uploads/survei/JPEG_20261216043309560.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60964333333334,
+          -7.95702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T04:34:25.544Z",
+        "foto": "/uploads/survei/JPEG_20261216043452436.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60910166666665,
+          -7.95753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T04:40:39.341Z",
+        "foto": "/uploads/survei/JPEG_20261216044050187.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61088666666666,
+          -7.95638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T04:41:40.944Z",
+        "foto": "/uploads/survei/JPEG_20261216044151718.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61087,
+          -7.956155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T04:42:18.618Z",
+        "foto": "/uploads/survei/JPEG_20261216044227314.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61085333333335,
+          -7.956021666666666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 10,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T04:44:12.248Z",
+        "foto": "/uploads/survei/JPEG_20261216044423909.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61031666666666,
+          -7.95651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 11,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T04:47:57.025Z",
+        "foto": "/uploads/survei/JPEG_20261216044829317.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6092491,
+          -7.9583775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 12,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T04:49:43.496Z",
+        "foto": "/uploads/survei/JPEG_20261216044953011.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60911833333331,
+          -7.960051666666669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 13,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T04:51:22.985Z",
+        "foto": "/uploads/survei/JPEG_20261216045135913.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60864666666664,
+          -7.960466666666667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 14,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T05:07:12.010Z",
+        "foto": "/uploads/survei/JPEG_20261216050729924.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60483889999998,
+          -7.9552365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 15,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T05:09:08.336Z",
+        "foto": "/uploads/survei/JPEG_20261216050925976.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60422333333332,
+          -7.954761666666668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 16,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T05:10:51.513Z",
+        "foto": "/uploads/survei/JPEG_20261216051100930.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60446833333332,
+          -7.954028333333334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 17,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T05:13:54.767Z",
+        "foto": "/uploads/survei/JPEG_20261216051412720.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6048,
+          -7.954281666666667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 18,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T05:21:44.975Z",
+        "foto": "/uploads/survei/JPEG_20261216052155673.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60473166666667,
+          -7.952595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 19,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T08:35:40.924Z",
+        "foto": "/uploads/survei/JPEG_20261216083559362.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60518,
+          -7.9452669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 20,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T08:40:24.824Z",
+        "foto": "/uploads/survei/JPEG_20261216084038542.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60411833333333,
+          -7.951146666666665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 21,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T08:43:07.157Z",
+        "foto": "/uploads/survei/JPEG_20261216084320316.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.605435,
+          -7.95299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 22,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T08:45:21.892Z",
+        "foto": "/uploads/survei/JPEG_20261216084531779.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60547166666666,
+          -7.954431666666664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 23,
+        "layer": "titik_074",
+        "timestamp": "2026-12-16T08:57:31.257Z",
+        "foto": "/uploads/survei/JPEG_20261216085829117.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6046376,
+          -7.9544251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 24,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T12:23:03.081Z",
+        "foto": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6042430856346,
+          -7.949915648736054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 25,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T12:27:23.810Z",
+        "foto": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60601548271028,
+          -7.949730936131295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 26,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T12:27:37.909Z",
+        "foto": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60596669976896,
+          -7.950606299882672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 27,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T12:28:41.737Z",
+        "foto": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60599833352676,
+          -7.950591969943623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 28,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:16:08.217Z",
+        "foto": "/uploads/survei/JPEG_20261216131638926.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61053098376152,
+          -7.951113162569656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 29,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:16:57.042Z",
+        "foto": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61038098454915,
+          -7.951079028374768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 30,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:19:19.645Z",
+        "foto": "/uploads/survei/JPEG_20261216131943770.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61074162098821,
+          -7.95091107488419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 31,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:20:33.136Z",
+        "foto": "/uploads/survei/JPEG_20261216132042587.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61107614274378,
+          -7.950859442360654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 32,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:21:19.462Z",
+        "foto": "/uploads/survei/JPEG_20261216132131188.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61097560551147,
+          -7.950160256135079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 33,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:22:15.052Z",
+        "foto": "/uploads/survei/JPEG_20261216132257941.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61181525896544,
+          -7.949187420315992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 34,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:23:57.133Z",
+        "foto": "/uploads/survei/JPEG_20261216132417505.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61204556353461,
+          -7.948276237533626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 35,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:26:09.841Z",
+        "foto": "/uploads/survei/JPEG_20261216132618863.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61309757365503,
+          -7.947009933731432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 36,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:26:22.113Z",
+        "foto": "/uploads/survei/JPEG_20261216132629721.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6131717023557,
+          -7.947005569010926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 37,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:26:32.988Z",
+        "foto": "/uploads/survei/JPEG_20261216132644476.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61317824027057,
+          -7.947061446794345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 38,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:26:47.811Z",
+        "foto": "/uploads/survei/JPEG_20261216132657409.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61316336500998,
+          -7.947045919033871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 39,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:27:01.685Z",
+        "foto": "/uploads/survei/JPEG_20261216132712440.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6131916323789,
+          -7.947054095378523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 40,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:27:47.203Z",
+        "foto": "/uploads/survei/JPEG_20261216132758734.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6132079823429,
+          -7.947107695531118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 41,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:29:36.406Z",
+        "foto": "/uploads/survei/JPEG_20261216132955691.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61329642201721,
+          -7.947376587086327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 42,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:31:02.467Z",
+        "foto": "/uploads/survei/JPEG_20261216133115405.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61367186263686,
+          -7.947851698084518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 43,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:32:31.644Z",
+        "foto": "/uploads/survei/JPEG_20261216133241579.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61390170284035,
+          -7.948249537536883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 44,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:32:49.219Z",
+        "foto": "/uploads/survei/JPEG_20261216133256803.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61398618490344,
+          -7.94816901505338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 45,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:32:59.363Z",
+        "foto": "/uploads/survei/JPEG_20261216133312735.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61401103505074,
+          -7.948167824473864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 46,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:33:18.361Z",
+        "foto": "/uploads/survei/JPEG_20261216133331386.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61400184443076,
+          -7.948216095569225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 47,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:33:34.217Z",
+        "foto": "/uploads/survei/JPEG_20261216133342224.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61404421810865,
+          -7.948245430950361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 48,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:33:45.283Z",
+        "foto": "/uploads/survei/JPEG_20261216133357472.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61400697549935,
+          -7.948254707682715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 49,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:34:21.324Z",
+        "foto": "/uploads/survei/JPEG_20261216133434286.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6142398920959,
+          -7.94847910758848
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 50,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:35:05.312Z",
+        "foto": "/uploads/survei/JPEG_20261216133513324.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61403076361174,
+          -7.948283515877973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 51,
+        "layer": "titik_125",
+        "timestamp": "2026-12-16T13:35:16.119Z",
+        "foto": "/uploads/survei/JPEG_20261216133626079.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6140123234248,
+          -7.948289131753099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 52,
+        "layer": "titik_187",
+        "timestamp": "2026-12-15T13:58:32.629Z",
+        "foto": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60381197,
+          -7.94706516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 53,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T03:49:46.298Z",
+        "foto": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60379443124876,
+          -7.946742694137822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 54,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T03:50:25.244Z",
+        "foto": "/uploads/survei/JPEG_20261216035148611.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60428548999997,
+          -7.95118733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 55,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T03:54:33.828Z",
+        "foto": "/uploads/survei/JPEG_20261216035517888.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60336455999999,
+          -7.95163501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 56,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T03:59:19.610Z",
+        "foto": "/uploads/survei/JPEG_20261216035952653.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60385146,
+          -7.95283337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 57,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T04:00:35.795Z",
+        "foto": "/uploads/survei/JPEG_20261216040130884.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60378572,
+          -7.95329862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 58,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T04:05:14.292Z",
+        "foto": "/uploads/survei/JPEG_20261216040619436.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60437158,
+          -7.95484216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 59,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T04:10:27.811Z",
+        "foto": "/uploads/survei/JPEG_20261216041046451.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60475077,
+          -7.95528169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 60,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T04:10:30.714Z",
+        "foto": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60475022,
+          -7.95528153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 61,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T04:14:54.802Z",
+        "foto": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60465296908878,
+          -7.95482534810636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 62,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T04:17:07.668Z",
+        "foto": "/uploads/survei/JPEG_20261216041719459.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60465296908878,
+          -7.95482534810636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 63,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T04:17:12.062Z",
+        "foto": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60465296908878,
+          -7.95482534810636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 64,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T05:24:45.900Z",
+        "foto": "/uploads/survei/JPEG_20261216052500187.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60459423098717,
+          -7.955334360610595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 65,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T05:24:49.553Z",
+        "foto": "/uploads/survei/JPEG_20261216052618146.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60459423098717,
+          -7.955334360610595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 66,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T05:25:49.636Z",
+        "foto": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6026858157237,
+          -7.946429500758092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 67,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T06:01:58.964Z",
+        "foto": "/uploads/survei/JPEG_20261216060212578.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60366861633283,
+          -7.945474385411622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 68,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T06:04:26.419Z",
+        "foto": "/uploads/survei/JPEG_20261216060442402.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60366861633283,
+          -7.945474385411622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 69,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T06:09:33.765Z",
+        "foto": "/uploads/survei/JPEG_20261216061003498.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60366861633283,
+          -7.945474385411622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 70,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T06:16:19.082Z",
+        "foto": "/uploads/survei/JPEG_20261216061637782.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60232454883267,
+          -7.955949146175862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 71,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T06:19:27.604Z",
+        "foto": "/uploads/survei/JPEG_20261216061943503.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.59960539270506,
+          -7.962026808840621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 72,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T06:21:50.398Z",
+        "foto": "/uploads/survei/JPEG_20261216062203305.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.59947112862638,
+          -7.963213306741405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 73,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T06:23:23.339Z",
+        "foto": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.59947112862638,
+          -7.963213306741405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 74,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T06:34:12.578Z",
+        "foto": "/uploads/survei/JPEG_20261216063421072.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.59947112862638,
+          -7.963213306741405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 75,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T06:38:04.557Z",
+        "foto": "/uploads/survei/JPEG_20261216063828664.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.59947112862638,
+          -7.963213306741405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 76,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T06:53:52.357Z",
+        "foto": "/uploads/survei/JPEG_20261216065404282.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.59937817657193,
+          -7.963796326002258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 77,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T06:57:58.667Z",
+        "foto": "/uploads/survei/JPEG_20261216065817948.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.59937817657193,
+          -7.963796326002258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 78,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T07:05:14.563Z",
+        "foto": "/uploads/survei/JPEG_20261216070528474.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5992852245175,
+          -7.964399801205146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 79,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T07:06:36.509Z",
+        "foto": "/uploads/survei/JPEG_20261216070651134.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5992852245175,
+          -7.964399801205146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 80,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T07:08:04.345Z",
+        "foto": "/uploads/survei/JPEG_20261216070815609.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60030100270762,
+          -7.958272779669749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 81,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T07:11:27.857Z",
+        "foto": "/uploads/survei/JPEG_20261216071143498.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.59914393711705,
+          -7.944222537826552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 82,
+        "layer": "titik_187",
+        "timestamp": "2026-12-16T10:03:17.641Z",
+        "foto": "/uploads/survei/JPEG_20261216100200574.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61189705810524,
+          -7.943280308723717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 83,
+        "layer": "titik_190",
+        "timestamp": "2026-12-15T13:59:41.585Z",
+        "foto": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.24775225131559,
+          -8.384070467768245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 85,
+        "layer": "titik_190",
+        "timestamp": "2026-12-15T14:01:20.961Z",
+        "foto": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60387760859832,
+          -7.947065446136075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 86,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:03:44.695Z",
+        "foto": "/uploads/survei/JPEG_20261216090402738.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.948959141796209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 87,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:08:50.241Z",
+        "foto": "/uploads/survei/JPEG_20261216090912986.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.948959141796209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 88,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:11:08.581Z",
+        "foto": "/uploads/survei/JPEG_20261216091128564.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.948959141796209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 89,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:12:20.756Z",
+        "foto": "/uploads/survei/JPEG_20261216091237519.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.948959141796209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 90,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:14:45.115Z",
+        "foto": "/uploads/survei/JPEG_20261216091501334.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.948959141796209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 91,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:16:55.091Z",
+        "foto": "/uploads/survei/JPEG_20261216091719331.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.948959141796209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 92,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:17:27.825Z",
+        "foto": "/uploads/survei/JPEG_20261216091739249.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.948959141796209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 93,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:19:29.700Z",
+        "foto": "/uploads/survei/JPEG_20261216091947218.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.948959141796209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 94,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:36:15.208Z",
+        "foto": "/uploads/survei/JPEG_20261216093629603.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.948959141796209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 95,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:39:41.334Z",
+        "foto": "/uploads/survei/JPEG_20261216094002742.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.949484822984999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 96,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:40:35.184Z",
+        "foto": "/uploads/survei/JPEG_20261216094101592.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.949484822984999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 97,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:42:32.980Z",
+        "foto": "/uploads/survei/JPEG_20261216094307346.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.949484822984999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 98,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:48:51.453Z",
+        "foto": "/uploads/survei/JPEG_20261216094913173.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.949484822984999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 99,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:50:46.038Z",
+        "foto": "/uploads/survei/JPEG_20261216095106320.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.949484822984999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 100,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:52:31.306Z",
+        "foto": "/uploads/survei/JPEG_20261216095258265.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.949484822984999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 101,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:54:22.574Z",
+        "foto": "/uploads/survei/JPEG_20261216095441044.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.949484822984999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 102,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:57:52.604Z",
+        "foto": "/uploads/survei/JPEG_20261216095809485.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.949484822984999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 103,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T09:59:33.999Z",
+        "foto": "/uploads/survei/JPEG_20261216095947969.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.949484822984999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 104,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T10:01:42.681Z",
+        "foto": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.949484822984999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 105,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T10:05:15.067Z",
+        "foto": "/uploads/survei/JPEG_20261216100531729.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.949484822984999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 106,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T10:05:41.858Z",
+        "foto": "/uploads/survei/JPEG_20261216100610951.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.949484822984999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 107,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T10:06:17.603Z",
+        "foto": "/uploads/survei/JPEG_20261216100633990.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.949484822984999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 108,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T10:08:59.145Z",
+        "foto": "/uploads/survei/JPEG_20261216100911906.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.949484822984999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 109,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T10:11:26.034Z",
+        "foto": "/uploads/survei/JPEG_20261216101210361.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.949484822984999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 110,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T10:13:39.525Z",
+        "foto": "/uploads/survei/JPEG_20261216101354214.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.949484822984999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 111,
+        "layer": "titik_190",
+        "timestamp": "2026-12-16T10:14:32.593Z",
+        "foto": "/uploads/survei/JPEG_20261216101456310.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60399488185774,
+          -7.949484822984999
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+import { NextResponse } from 'next/server';
+import { sql } from '@/lib/db';
+export async function GET(){try{const rows=await sql`SELECT v.ranking_sistem,v.skor_ahli,v.kesesuaian_ahli,v.is_match,n.nama AS narasumber,r.kode_titik,r.v,r.kelas FROM validasi_lokasi v JOIN narasumber n ON n.id=v.narasumber_id JOIN hasil_weighted_product h ON h.id=v.hasil_wp_id JOIN sel_raster s ON s.id=h.sel_raster_id JOIN ranking_titik r ON r.id_titik=s.baris WHERE v.komentar LIKE 'SINTETIS%' ORDER BY v.ranking_sistem,n.nama`;const summary=await sql`SELECT metrik,nilai,satuan FROM validasi_ringkasan_sintetis ORDER BY id`;return NextResponse.json({status:'SINTETIS',rows,summary})}catch{return NextResponse.json({error:'Data validasi belum tersedia'},{status:500})}}

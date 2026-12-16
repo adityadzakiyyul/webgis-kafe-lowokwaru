@@ -1,0 +1,16 @@
+@import 'leaflet/dist/leaflet.css';
+@import 'tailwindcss';
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f8fafc; color: #0f172a; font-family: Arial, sans-serif; }
+.card { border: 1px solid #e2e8f0; border-radius: 1rem; background: rgba(255,255,255,.9); box-shadow: 0 8px 30px rgba(15,23,42,.06); transition: .2s; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(15,23,42,.12); border-color: #93c5fd; }
+.badge { display:inline-block; border-radius:999px; background:#dbeafe; color:#1d4ed8; padding:.35rem .7rem; font-size:.7rem; font-weight:800; letter-spacing:.12em; }
+.button-primary { display:inline-block; border-radius:.75rem; background:#2563eb; color:#fff; padding:.75rem 1rem; font-weight:700; box-shadow:0 8px 18px #2563eb33; }
+.button-primary:hover { background:#1d4ed8; }
+.stat { display:flex; flex-direction:column; gap:.25rem; border:1px solid #e2e8f0; border-radius:1rem; background:#fff; padding:1rem 1.25rem; }
+.stat b { font-size:1.75rem; color:#0f172a; }
+.stat span { font-size:.8rem; color:#64748b; }
+.icon { display:flex; height:2.75rem; width:2.75rem; align-items:center; justify-content:center; border-radius:.75rem; font-size:1.4rem; font-weight:bold; }
+.icon.blue { background:#dbeafe; color:#2563eb; } .icon.violet { background:#ede9fe; color:#7c3aed; } .icon.emerald { background:#d1fae5; color:#059669; } .icon.amber { background:#fef3c7; color:#d97706; }
