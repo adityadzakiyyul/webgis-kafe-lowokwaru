@@ -1,0 +1,2512 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6036548,
+          -7.942946
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-001",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.942946,
+        "longitude": 112.6036548,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:13:55",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60364333333334,
+          -7.942928333333334
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-002",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.942928333333334,
+        "longitude": 112.60364333333334,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:16:40",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60800569999998,
+          -7.9564995
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-003",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9564995,
+        "longitude": 112.60800569999998,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:28:40",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60880166666664,
+          -7.955343333333333
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-004",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.955343333333333,
+        "longitude": 112.60880166666664,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:30:27",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60964333333334,
+          -7.95702
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-005",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.95702,
+        "longitude": 112.60964333333334,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:32:45",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60910166666665,
+          -7.95753
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-006",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.95753,
+        "longitude": 112.60910166666665,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:34:25",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61088666666666,
+          -7.95638
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-007",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.95638,
+        "longitude": 112.61088666666666,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:40:39",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61087,
+          -7.956155
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-008",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.956155,
+        "longitude": 112.61087,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:41:40",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61085333333335,
+          -7.956021666666666
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-009",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.956021666666666,
+        "longitude": 112.61085333333335,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:42:18",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61031666666666,
+          -7.95651
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-010",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.95651,
+        "longitude": 112.61031666666666,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:44:12",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6092491,
+          -7.9583775
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-011",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9583775,
+        "longitude": 112.6092491,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:47:57",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60911833333331,
+          -7.960051666666669
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-012",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.960051666666669,
+        "longitude": 112.60911833333331,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:49:43",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60864666666664,
+          -7.960466666666667
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-013",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.960466666666667,
+        "longitude": 112.60864666666664,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:51:22",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60483889999998,
+          -7.9552365
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-014",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9552365,
+        "longitude": 112.60483889999998,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "05:07:12",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60422333333332,
+          -7.954761666666668
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-015",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.954761666666668,
+        "longitude": 112.60422333333332,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "05:09:08",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60446833333332,
+          -7.954028333333334
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-016",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.954028333333334,
+        "longitude": 112.60446833333332,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "05:10:51",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6048,
+          -7.954281666666667
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-017",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.954281666666667,
+        "longitude": 112.6048,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "05:13:54",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60473166666667,
+          -7.952595
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-018",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.952595,
+        "longitude": 112.60473166666667,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "05:21:44",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60518,
+          -7.9452669
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-019",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9452669,
+        "longitude": 112.60518,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "08:35:40",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60411833333333,
+          -7.951146666666665
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-020",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.951146666666665,
+        "longitude": 112.60411833333333,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "08:40:24",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.605435,
+          -7.95299
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-021",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.95299,
+        "longitude": 112.605435,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "08:43:07",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60547166666666,
+          -7.954431666666664
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-022",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.954431666666664,
+        "longitude": 112.60547166666666,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "08:45:21",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6046376,
+          -7.9544251
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-074-023",
+        "surveyor_nim": "230605110074",
+        "surveyor_nama": "Muhammad Athourrahman",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9544251,
+        "longitude": 112.6046376,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "08:57:31",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6042430856346,
+          -7.949915648736054
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-024",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.949915648736054,
+        "longitude": 112.6042430856346,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "12:23:03",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60601548271028,
+          -7.949730936131295
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-025",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.949730936131295,
+        "longitude": 112.60601548271028,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "12:27:23",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60596669976896,
+          -7.950606299882672
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-026",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.950606299882672,
+        "longitude": 112.60596669976896,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "12:27:37",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60599833352676,
+          -7.950591969943623
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-027",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.950591969943623,
+        "longitude": 112.60599833352676,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "12:28:41",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61053098376152,
+          -7.951113162569656
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-028",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.951113162569656,
+        "longitude": 112.61053098376152,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:16:08",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61038098454915,
+          -7.951079028374768
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-029",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.951079028374768,
+        "longitude": 112.61038098454915,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:16:57",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61074162098821,
+          -7.95091107488419
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-030",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.95091107488419,
+        "longitude": 112.61074162098821,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:19:19",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61107614274378,
+          -7.950859442360654
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-031",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.950859442360654,
+        "longitude": 112.61107614274378,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:20:33",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61097560551147,
+          -7.950160256135079
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-032",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.950160256135079,
+        "longitude": 112.61097560551147,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:21:19",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61181525896544,
+          -7.949187420315992
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-033",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.949187420315992,
+        "longitude": 112.61181525896544,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:22:15",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61204556353461,
+          -7.948276237533626
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-034",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.948276237533626,
+        "longitude": 112.61204556353461,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:23:57",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61309757365503,
+          -7.947009933731432
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-035",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.947009933731432,
+        "longitude": 112.61309757365503,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:26:09",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6131717023557,
+          -7.947005569010926
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-036",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.947005569010926,
+        "longitude": 112.6131717023557,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:26:22",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61317824027057,
+          -7.947061446794345
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-037",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.947061446794345,
+        "longitude": 112.61317824027057,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:26:32",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61316336500998,
+          -7.947045919033871
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-038",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.947045919033871,
+        "longitude": 112.61316336500998,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:26:47",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6131916323789,
+          -7.947054095378523
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-039",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.947054095378523,
+        "longitude": 112.6131916323789,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:27:01",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6132079823429,
+          -7.947107695531118
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-040",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.947107695531118,
+        "longitude": 112.6132079823429,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:27:47",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61329642201721,
+          -7.947376587086327
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-041",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.947376587086327,
+        "longitude": 112.61329642201721,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:29:36",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61367186263686,
+          -7.947851698084518
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-042",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.947851698084518,
+        "longitude": 112.61367186263686,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:31:02",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61390170284035,
+          -7.948249537536883
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-043",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.948249537536883,
+        "longitude": 112.61390170284035,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:32:31",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61398618490344,
+          -7.94816901505338
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-044",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.94816901505338,
+        "longitude": 112.61398618490344,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:32:49",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61401103505074,
+          -7.948167824473864
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-045",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.948167824473864,
+        "longitude": 112.61401103505074,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:32:59",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61400184443076,
+          -7.948216095569225
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-046",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.948216095569225,
+        "longitude": 112.61400184443076,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:33:18",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61404421810865,
+          -7.948245430950361
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-047",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.948245430950361,
+        "longitude": 112.61404421810865,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:33:34",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61400697549935,
+          -7.948254707682715
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-048",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.948254707682715,
+        "longitude": 112.61400697549935,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:33:45",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6142398920959,
+          -7.94847910758848
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-049",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.94847910758848,
+        "longitude": 112.6142398920959,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:34:21",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61403076361174,
+          -7.948283515877973
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-050",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.948283515877973,
+        "longitude": 112.61403076361174,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:35:05",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6140123234248,
+          -7.948289131753099
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-125-051",
+        "surveyor_nim": "230605110125",
+        "surveyor_nama": "Muhammad Ghifarin Azzam",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.948289131753099,
+        "longitude": 112.6140123234248,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "13:35:16",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60381197,
+          -7.94706516
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-052",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.94706516,
+        "longitude": 112.60381197,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-15T00:00:00.000Z",
+        "waktu_survei": "13:58:32",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60379443124876,
+          -7.946742694137822
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-053",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.946742694137822,
+        "longitude": 112.60379443124876,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "03:49:46",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60428548999997,
+          -7.95118733
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-054",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.95118733,
+        "longitude": 112.60428548999997,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "03:50:25",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60336455999999,
+          -7.95163501
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-055",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.95163501,
+        "longitude": 112.60336455999999,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "03:54:33",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60385146,
+          -7.95283337
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-056",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.95283337,
+        "longitude": 112.60385146,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "03:59:19",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60378572,
+          -7.95329862
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-057",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.95329862,
+        "longitude": 112.60378572,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:00:35",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60437158,
+          -7.95484216
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-058",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.95484216,
+        "longitude": 112.60437158,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:05:14",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60475077,
+          -7.95528169
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-059",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.95528169,
+        "longitude": 112.60475077,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:10:27",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60475022,
+          -7.95528153
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-060",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.95528153,
+        "longitude": 112.60475022,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:10:30",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60465296908878,
+          -7.95482534810636
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-061",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.95482534810636,
+        "longitude": 112.60465296908878,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:14:54",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60465296908878,
+          -7.95482534810636
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-062",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.95482534810636,
+        "longitude": 112.60465296908878,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:17:07",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60465296908878,
+          -7.95482534810636
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-063",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.95482534810636,
+        "longitude": 112.60465296908878,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "04:17:12",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60459423098717,
+          -7.955334360610595
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-064",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.955334360610595,
+        "longitude": 112.60459423098717,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "05:24:45",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60459423098717,
+          -7.955334360610595
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-065",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.955334360610595,
+        "longitude": 112.60459423098717,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "05:24:49",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6026858157237,
+          -7.946429500758092
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-066",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.946429500758092,
+        "longitude": 112.6026858157237,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "05:25:49",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60366861633283,
+          -7.945474385411622
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-067",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.945474385411622,
+        "longitude": 112.60366861633283,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "06:01:58",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60366861633283,
+          -7.945474385411622
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-068",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.945474385411622,
+        "longitude": 112.60366861633283,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "06:04:26",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60366861633283,
+          -7.945474385411622
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-069",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.945474385411622,
+        "longitude": 112.60366861633283,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "06:09:33",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60232454883267,
+          -7.955949146175862
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-070",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.955949146175862,
+        "longitude": 112.60232454883267,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "06:16:19",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.59960539270506,
+          -7.962026808840621
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-071",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.962026808840621,
+        "longitude": 112.59960539270506,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "06:19:27",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.59947112862638,
+          -7.963213306741405
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-072",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.963213306741405,
+        "longitude": 112.59947112862638,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "06:21:50",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.59947112862638,
+          -7.963213306741405
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-073",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.963213306741405,
+        "longitude": 112.59947112862638,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "06:23:23",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.59947112862638,
+          -7.963213306741405
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-074",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.963213306741405,
+        "longitude": 112.59947112862638,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "06:34:12",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.59947112862638,
+          -7.963213306741405
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-075",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.963213306741405,
+        "longitude": 112.59947112862638,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "06:38:04",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.59937817657193,
+          -7.963796326002258
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-076",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.963796326002258,
+        "longitude": 112.59937817657193,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "06:53:52",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.59937817657193,
+          -7.963796326002258
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-077",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.963796326002258,
+        "longitude": 112.59937817657193,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "06:57:58",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5992852245175,
+          -7.964399801205146
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-078",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.964399801205146,
+        "longitude": 112.5992852245175,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "07:05:14",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5992852245175,
+          -7.964399801205146
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-079",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.964399801205146,
+        "longitude": 112.5992852245175,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "07:06:36",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60030100270762,
+          -7.958272779669749
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-080",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.958272779669749,
+        "longitude": 112.60030100270762,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "07:08:04",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.59914393711705,
+          -7.944222537826552
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-081",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.944222537826552,
+        "longitude": 112.59914393711705,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "07:11:27",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.61189705810524,
+          -7.943280308723717
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-187-082",
+        "surveyor_nim": "230605110187",
+        "surveyor_nama": "Mohammad Rafi Dzikrul H",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.943280308723717,
+        "longitude": 112.61189705810524,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "10:03:17",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.60387760859832,
+          -7.947065446136075
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-085",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.947065446136075,
+        "longitude": 112.60387760859832,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-15T00:00:00.000Z",
+        "waktu_survei": "14:01:20",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6200972,
+          -7.9476594
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-086",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9476594,
+        "longitude": 112.6200972,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:03:44",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6285264,
+          -7.9437339
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-087",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9437339,
+        "longitude": 112.6285264,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:08:50",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6290925,
+          -7.9427931
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-088",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9427931,
+        "longitude": 112.6290925,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:11:08",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6289669,
+          -7.943035
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-089",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.943035,
+        "longitude": 112.6289669,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:12:20",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6316475,
+          -7.9464375
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-090",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9464375,
+        "longitude": 112.6316475,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:14:45",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6316578,
+          -7.9503706
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-091",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9503706,
+        "longitude": 112.6316578,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:16:55",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6316317,
+          -7.9503381
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-092",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9503381,
+        "longitude": 112.6316317,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:17:27",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6293503,
+          -7.9500481
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-093",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9500481,
+        "longitude": 112.6293503,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:19:29",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6047869,
+          -7.9350433
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-094",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9350433,
+        "longitude": 112.6047869,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:36:15",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6008875,
+          -7.9345758
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-095",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9345758,
+        "longitude": 112.6008875,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:39:41",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6007458,
+          -7.9344989
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-096",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9344989,
+        "longitude": 112.6007458,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:40:35",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5986728,
+          -7.9331822
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-097",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9331822,
+        "longitude": 112.5986728,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:42:32",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5880222,
+          -7.9334417
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-098",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9334417,
+        "longitude": 112.5880222,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:48:51",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5819175,
+          -7.9324475
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-099",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9324475,
+        "longitude": 112.5819175,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:50:46",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5771,
+          -7.9322069
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-100",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9322069,
+        "longitude": 112.5771,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:52:31",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5815342,
+          -7.9324211
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-101",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9324211,
+        "longitude": 112.5815342,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:54:22",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5919117,
+          -7.9351272
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-102",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9351272,
+        "longitude": 112.5919117,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:57:52",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5957997,
+          -7.9373894
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-103",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9373894,
+        "longitude": 112.5957997,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "09:59:33",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5987447,
+          -7.9393839
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-104",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9393839,
+        "longitude": 112.5987447,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "10:01:42",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5961475,
+          -7.9392828
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-105",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9392828,
+        "longitude": 112.5961475,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "10:05:15",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.59611,
+          -7.939455
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-106",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.939455,
+        "longitude": 112.59611,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "10:05:41",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5960903,
+          -7.9396136
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-107",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9396136,
+        "longitude": 112.5960903,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "10:06:17",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6022456,
+          -7.9408694
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-108",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9408694,
+        "longitude": 112.6022456,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "10:08:59",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6021281,
+          -7.9434731
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-109",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9434731,
+        "longitude": 112.6021281,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "10:11:26",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6019556,
+          -7.9445894
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-110",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9445894,
+        "longitude": 112.6019556,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "10:13:39",
+        "status": "validated",
+        "catatan": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6018589,
+          -7.9448828
+        ]
+      },
+      "properties": {
+        "kode_titik": "TPS-190-111",
+        "surveyor_nim": "230605110190",
+        "surveyor_nama": "M Aditya Dzakiyyul F",
+        "kelurahan": "Lowokwaru",
+        "latitude": -7.9448828,
+        "longitude": 112.6018589,
+        "elevasi_m": null,
+        "tanggal_survei": "2026-12-16T00:00:00.000Z",
+        "waktu_survei": "10:14:32",
+        "status": "validated",
+        "catatan": null
+      }
+    }
+  ]
+}
