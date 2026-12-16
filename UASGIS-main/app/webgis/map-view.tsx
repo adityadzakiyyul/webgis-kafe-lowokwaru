@@ -26,11 +26,6 @@ type SurveyProperties = {
 };
 type SurveyData = FeatureCollection<Point, SurveyProperties>;
 
-type DisplayFeature = SurveyData['features'][number] & {
-  displayCoords: [number, number]; // [lat, lng]
-  isJittered: boolean;
-};
-
 const SURVEYOR_CONFIG: Record<string, { label: string; color: string }> = {
   '230605110190': { label: 'M Aditya Dzakiyyul F (190)', color: '#16a34a' }, // Hijau
   '230605110074': { label: 'Muhammad Athourrahman (074)', color: '#f97316' }, // Oranye
@@ -47,11 +42,14 @@ function getSurveyorColor(nim: string, kodeTitik: string): string {
   return '#64748b';
 }
 
-function FitBounds({ features }: { features: DisplayFeature[] }) {
+function FitBounds({ features }: { features: SurveyData['features'] }) {
   const map = useMap();
   useEffect(() => {
     if (features.length === 0) return;
-    const bounds = features.map((f) => f.displayCoords);
+    const bounds = features.map(
+      ({ geometry }) =>
+        [geometry.coordinates[1], geometry.coordinates[0]] as [number, number]
+    );
     map.fitBounds(bounds, { padding: [40, 40], maxZoom: 17 });
   }, [features, map]);
   return null;
@@ -61,16 +59,20 @@ function FlyToSelected({
   target,
   markerRefs,
 }: {
-  target: DisplayFeature | null;
+  target: SurveyData['features'][number] | null;
   markerRefs: React.MutableRefObject<Record<number, LeafletCircleMarker | null>>;
 }) {
   const map = useMap();
   useEffect(() => {
     if (!target) return;
-    map.flyTo(target.displayCoords, 18, { duration: 0.8 });
+    const [lng, lat] = target.geometry.coordinates;
+    map.flyTo([lat, lng], 18, { duration: 0.8 });
     const timer = setTimeout(() => {
       const marker = markerRefs.current[target.properties.id];
-      if (marker) marker.openPopup();
+      if (marker) {
+        marker.bringToFront();
+        marker.openPopup();
+      }
     }, 850);
     return () => clearTimeout(timer);
   }, [target, map, markerRefs]);
@@ -82,7 +84,7 @@ export default function MapView() {
   const [error, setError] = useState<string | null>(null);
   const [selectedNim, setSelectedNim] = useState<string>('ALL');
   const [colorMode, setColorMode] = useState<'surveyor' | 'kesesuaian'>('surveyor');
-  const [activeFeature, setActiveFeature] = useState<DisplayFeature | null>(null);
+  const [activeFeature, setActiveFeature] = useState<SurveyData['features'][number] | null>(null);
   const markerRefs = useRef<Record<number, LeafletCircleMarker | null>>({});
 
   useEffect(() => {
@@ -95,49 +97,14 @@ export default function MapView() {
       .catch((reason: Error) => setError(reason.message));
   }, []);
 
-  // Filter berdasarkan surveyor & pisahkan titik yang bertumpuk (spiderfy)
-  const displayFeatures = useMemo<DisplayFeature[]>(() => {
+  const filteredFeatures = useMemo(() => {
     if (!data) return [];
-
-    const filtered =
-      selectedNim === 'ALL'
-        ? data.features
-        : data.features.filter(
-            (f) =>
-              f.properties.nim === selectedNim ||
-              f.properties.kode_titik?.startsWith(`TPS-${selectedNim.slice(-3)}`)
-          );
-
-    // Kelompokkan koordinat yang sama/sangat berdekatan (~5 meter)
-    const coordGroups = new Map<string, number>();
-    return filtered.map((feature) => {
-      const [lng, lat] = feature.geometry.coordinates;
-      const bucketKey = `${lat.toFixed(4)}_${lng.toFixed(4)}`;
-      const indexInGroup = coordGroups.get(bucketKey) || 0;
-      coordGroups.set(bucketKey, indexInGroup + 1);
-
-      if (indexInGroup === 0) {
-        return {
-          ...feature,
-          displayCoords: [lat, lng],
-          isJittered: false,
-        };
-      }
-
-      // Sebar melingkar agar semua marker yang bertumpuk terlihat dan bisa diklik
-      const ring = Math.floor((indexInGroup - 1) / 8) + 1;
-      const angle = ((indexInGroup - 1) % 8) * (Math.PI / 4) + ring * 0.35;
-      const radiusDeg = 0.00012 * ring; // ~13 meter per cincin
-
-      return {
-        ...feature,
-        displayCoords: [
-          lat + radiusDeg * Math.sin(angle),
-          lng + radiusDeg * Math.cos(angle),
-        ],
-        isJittered: true,
-      };
-    });
+    if (selectedNim === 'ALL') return data.features;
+    return data.features.filter(
+      (f) =>
+        f.properties.nim === selectedNim ||
+        f.properties.kode_titik?.startsWith(`TPS-${selectedNim.slice(-3)}`)
+    );
   }, [data, selectedNim]);
 
   if (error) return <p className="mt-6 rounded bg-red-50 p-4 text-red-700">{error}</p>;
@@ -156,7 +123,7 @@ export default function MapView() {
       {/* Header jumlah titik, filter surveyor, dan pilihan mode warna */}
       <div className="flex flex-col gap-3 border-b p-4 md:flex-row md:items-center md:justify-between">
         <div className="font-medium">
-          Menampilkan {displayFeatures.length} dari {data.features.length} titik survei
+          Menampilkan {filteredFeatures.length} dari {data.features.length} titik survei
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
@@ -222,16 +189,16 @@ export default function MapView() {
         </div>
       )}
 
-      {/* Peta Leaflet */}
+      {/* Peta Leaflet dengan koordinat asli 100% */}
       <MapContainer center={[-7.95, 112.6]} zoom={14} className="h-[65vh] w-full">
         <TileLayer
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
-        <FitBounds features={displayFeatures} />
+        <FitBounds features={filteredFeatures} />
         <FlyToSelected target={activeFeature} markerRefs={markerRefs} />
-        {displayFeatures.map((feature) => {
-          const [origLng, origLat] = feature.geometry.coordinates;
+        {filteredFeatures.map((feature) => {
+          const [lng, lat] = feature.geometry.coordinates;
           const {
             id,
             kode_titik,
@@ -256,7 +223,7 @@ export default function MapView() {
               ref={(el) => {
                 markerRefs.current[id] = el;
               }}
-              center={feature.displayCoords}
+              center={[lat, lng]}
               radius={8}
               pathOptions={{
                 color: '#ffffff',
@@ -285,7 +252,7 @@ export default function MapView() {
                     </div>
                     <div>Tanggal: {new Date(tanggal).toLocaleDateString('id-ID')}</div>
                     <div>
-                      Koordinat Asli: {origLat.toFixed(6)}, {origLng.toFixed(6)}
+                      Koordinat: {lat.toFixed(6)}, {lng.toFixed(6)}
                     </div>
                   </div>
 
@@ -329,7 +296,7 @@ export default function MapView() {
       <div className="border-t bg-slate-50 p-4">
         <div className="mb-3 flex items-center justify-between">
           <h2 className="text-sm font-semibold text-slate-800">
-            Daftar Titik Survei ({displayFeatures.length} titik) — Klik baris untuk menuju lokasi di peta
+            Daftar Titik Survei ({filteredFeatures.length} titik) — Klik baris untuk membuka detail &amp; foto titik di peta
           </h2>
         </div>
 
@@ -345,8 +312,8 @@ export default function MapView() {
               </tr>
             </thead>
             <tbody className="divide-y">
-              {displayFeatures.map((feature) => {
-                const [origLng, origLat] = feature.geometry.coordinates;
+              {filteredFeatures.map((feature) => {
+                const [lng, lat] = feature.geometry.coordinates;
                 const { id, kode_titik, surveyor, nim, label_kesesuaian, skor_wp } =
                   feature.properties;
                 const dotColor = getSurveyorColor(nim, kode_titik);
@@ -374,7 +341,7 @@ export default function MapView() {
                     </td>
                     <td className="px-3 py-2">{surveyor}</td>
                     <td className="px-3 py-2 font-mono">
-                      {origLat.toFixed(6)}, {origLng.toFixed(6)}
+                      {lat.toFixed(6)}, {lng.toFixed(6)}
                     </td>
                     <td className="px-3 py-2 capitalize">
                       {label_kesesuaian ? label_kesesuaian.replace(/_/g, ' ') : '-'}
